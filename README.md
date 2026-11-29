@@ -9,7 +9,8 @@ All experiments use the same model, data split, starting weights (fixed seed, ch
 | Notebook | What it does |
 |---|---|
 | `notebooks/01_baseline.ipynb` | One model trained with AdamW. The reference run. |
-| `notebooks/02_diloco.ipynb` | Four simulated workers with DiLoCo (AdamW inside each worker, Nesterov SGD to combine them), syncing every H = 1, 10 or 50 steps. |
+| `notebooks/02_diloco.ipynb` | Pilot: four simulated workers with DiLoCo (AdamW inside each worker, Nesterov SGD to combine them), syncing every H = 1, 10 or 50 steps. |
+| `notebooks/03_diloco_controls.ipynb` | DiLoCo with controls: a second baseline at the same total batch size (256), simple averaging as an alternative outer optimizer, a momentum control at H = 1, and built-in numerical checks. |
 
 ## Results
 
@@ -21,4 +22,4 @@ The notebooks are self-contained. Each one downloads the dataset and defines its
 
 ## Limits
 
-Workers are simulated one after another on a single GPU. Recorded times are single-GPU simulation times and do not measure real distributed speed. Communication volumes are calculated from model size, not measured.
+Workers are simulated one after another on a single GPU. Recorded times are single-GPU simulation times and do not measure real distributed speed. Communication volumes are calculated from model size (FP32, workers to server only), not measured. Workers sample independently from one shared pool of training text. Results come from one seed, with outer optimizer settings fixed rather than tuned.
