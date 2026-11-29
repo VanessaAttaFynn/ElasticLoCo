@@ -1,0 +1,24 @@
+# ElasticLoCo Playground
+
+A small, reproducible playground for exploring distributed training with local updates (DiLoCo-style) and learned optimizers, on a tiny GPT trained on Tiny Shakespeare.
+
+All experiments use the same model, data split, starting weights (fixed seed, checked by SHA-256) and token budget, so their results can be compared directly.
+
+## Notebooks
+
+| Notebook | What it does |
+|---|---|
+| `notebooks/01_baseline.ipynb` | One model trained with AdamW. The reference run. |
+| `notebooks/02_diloco.ipynb` | Four simulated workers with DiLoCo (AdamW inside each worker, Nesterov SGD to combine them), syncing every H = 1, 10 or 50 steps. |
+
+## Results
+
+Raw metrics from each run are stored in `results/metrics/` as JSON, and plots in `results/figures/`.
+
+## Running
+
+The notebooks are self-contained. Each one downloads the dataset and defines its own model, so it can run on a Google Colab GPU runtime without any local files.
+
+## Limits
+
+Workers are simulated one after another on a single GPU. Recorded times are single-GPU simulation times and do not measure real distributed speed. Communication volumes are calculated from model size, not measured.
