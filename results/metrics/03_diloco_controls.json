@@ -42,149 +42,149 @@
    "batch_size": 64,
    "updates": 2000,
    "tokens": 16384000,
-   "final_val_loss": 1.5845,
-   "loop_time_s_single_gpu": 49.99,
-   "final_weights_sha256": "79ecea1df81525b6b4032490c337262ea5af67fe6b65c6b3008cb37299d32e90",
+   "final_val_loss": 1.5848,
+   "loop_time_s_single_gpu": 49.09,
+   "final_weights_sha256": "59041f735c1606820b697b9772caca41eb3dff478f453358bd4f99949aa9d17b",
    "history": [
     {
      "tokens": 819200,
      "updates": 100,
      "train_loss_interval_mean": 3.0552,
      "val_loss": 2.5093,
-     "loop_time_s": 2.85
+     "loop_time_s": 2.81
     },
     {
      "tokens": 1638400,
      "updates": 200,
      "train_loss_interval_mean": 2.3987,
      "val_loss": 2.3223,
-     "loop_time_s": 5.21
+     "loop_time_s": 5.2
     },
     {
      "tokens": 2457600,
      "updates": 300,
      "train_loss_interval_mean": 2.2289,
      "val_loss": 2.1902,
-     "loop_time_s": 7.58
+     "loop_time_s": 7.57
     },
     {
      "tokens": 3276800,
      "updates": 400,
      "train_loss_interval_mean": 2.0728,
-     "val_loss": 2.0585,
-     "loop_time_s": 9.97
+     "val_loss": 2.0587,
+     "loop_time_s": 10.22
     },
     {
      "tokens": 4096000,
      "updates": 500,
      "train_loss_interval_mean": 1.9265,
-     "val_loss": 1.9828,
-     "loop_time_s": 12.44
+     "val_loss": 1.9822,
+     "loop_time_s": 12.58
     },
     {
      "tokens": 4915200,
      "updates": 600,
-     "train_loss_interval_mean": 1.8221,
-     "val_loss": 1.9139,
-     "loop_time_s": 14.84
+     "train_loss_interval_mean": 1.8219,
+     "val_loss": 1.9143,
+     "loop_time_s": 14.95
     },
     {
      "tokens": 5734400,
      "updates": 700,
-     "train_loss_interval_mean": 1.7331,
-     "val_loss": 1.8561,
-     "loop_time_s": 17.25
+     "train_loss_interval_mean": 1.7328,
+     "val_loss": 1.8567,
+     "loop_time_s": 17.37
     },
     {
      "tokens": 6553600,
      "updates": 800,
-     "train_loss_interval_mean": 1.6666,
-     "val_loss": 1.805,
-     "loop_time_s": 19.66
+     "train_loss_interval_mean": 1.6663,
+     "val_loss": 1.8047,
+     "loop_time_s": 19.79
     },
     {
      "tokens": 7372800,
      "updates": 900,
-     "train_loss_interval_mean": 1.6127,
-     "val_loss": 1.759,
-     "loop_time_s": 22.16
+     "train_loss_interval_mean": 1.6125,
+     "val_loss": 1.7585,
+     "loop_time_s": 22.19
     },
     {
      "tokens": 8192000,
      "updates": 1000,
-     "train_loss_interval_mean": 1.569,
-     "val_loss": 1.7317,
-     "loop_time_s": 24.65
+     "train_loss_interval_mean": 1.5688,
+     "val_loss": 1.7316,
+     "loop_time_s": 24.58
     },
     {
      "tokens": 9011200,
      "updates": 1100,
-     "train_loss_interval_mean": 1.5338,
-     "val_loss": 1.6988,
-     "loop_time_s": 27.09
+     "train_loss_interval_mean": 1.5335,
+     "val_loss": 1.6987,
+     "loop_time_s": 26.99
     },
     {
      "tokens": 9830400,
      "updates": 1200,
-     "train_loss_interval_mean": 1.5016,
-     "val_loss": 1.6822,
-     "loop_time_s": 29.84
+     "train_loss_interval_mean": 1.5014,
+     "val_loss": 1.6818,
+     "loop_time_s": 29.43
     },
     {
      "tokens": 10649600,
      "updates": 1300,
-     "train_loss_interval_mean": 1.4765,
-     "val_loss": 1.6577,
-     "loop_time_s": 32.3
+     "train_loss_interval_mean": 1.4763,
+     "val_loss": 1.658,
+     "loop_time_s": 31.89
     },
     {
      "tokens": 11468800,
      "updates": 1400,
-     "train_loss_interval_mean": 1.4472,
-     "val_loss": 1.6448,
-     "loop_time_s": 34.78
+     "train_loss_interval_mean": 1.4471,
+     "val_loss": 1.645,
+     "loop_time_s": 34.31
     },
     {
      "tokens": 12288000,
      "updates": 1500,
-     "train_loss_interval_mean": 1.4314,
-     "val_loss": 1.6275,
-     "loop_time_s": 37.31
+     "train_loss_interval_mean": 1.4312,
+     "val_loss": 1.6273,
+     "loop_time_s": 36.75
     },
     {
      "tokens": 13107200,
      "updates": 1600,
-     "train_loss_interval_mean": 1.4213,
-     "val_loss": 1.6218,
-     "loop_time_s": 39.86
+     "train_loss_interval_mean": 1.4211,
+     "val_loss": 1.6221,
+     "loop_time_s": 39.19
     },
     {
      "tokens": 13926400,
      "updates": 1700,
-     "train_loss_interval_mean": 1.4023,
-     "val_loss": 1.6025,
-     "loop_time_s": 42.36
+     "train_loss_interval_mean": 1.4021,
+     "val_loss": 1.6027,
+     "loop_time_s": 41.66
     },
     {
      "tokens": 14745600,
      "updates": 1800,
-     "train_loss_interval_mean": 1.3926,
-     "val_loss": 1.593,
-     "loop_time_s": 44.87
+     "train_loss_interval_mean": 1.3924,
+     "val_loss": 1.5931,
+     "loop_time_s": 44.16
     },
     {
      "tokens": 15564800,
      "updates": 1900,
-     "train_loss_interval_mean": 1.3811,
-     "val_loss": 1.5887,
-     "loop_time_s": 47.4
+     "train_loss_interval_mean": 1.381,
+     "val_loss": 1.5888,
+     "loop_time_s": 46.62
     },
     {
      "tokens": 16384000,
      "updates": 2000,
-     "train_loss_interval_mean": 1.3796,
-     "val_loss": 1.5845,
-     "loop_time_s": 49.99
+     "train_loss_interval_mean": 1.3794,
+     "val_loss": 1.5848,
+     "loop_time_s": 49.09
     }
    ]
   },
@@ -193,149 +193,149 @@
    "batch_size": 256,
    "updates": 500,
    "tokens": 16384000,
-   "final_val_loss": 1.9516,
-   "loop_time_s_single_gpu": 49.38,
-   "final_weights_sha256": "51d8ffabcc53b977b1e2e7f627be66367867122ce65ac3ec96c28e36299d519c",
+   "final_val_loss": 1.9503,
+   "loop_time_s_single_gpu": 46.91,
+   "final_weights_sha256": "1589eb374a02efc50ed67658876e43223ebc3f35a3946336313581da6c17efce",
    "history": [
     {
      "tokens": 819200,
      "updates": 25,
      "train_loss_interval_mean": 3.5643,
      "val_loss": 2.9795,
-     "loop_time_s": 2.36
+     "loop_time_s": 2.29
     },
     {
      "tokens": 1638400,
      "updates": 50,
      "train_loss_interval_mean": 2.7074,
      "val_loss": 2.5666,
-     "loop_time_s": 4.72
+     "loop_time_s": 4.58
     },
     {
      "tokens": 2457600,
      "updates": 75,
      "train_loss_interval_mean": 2.5073,
      "val_loss": 2.4682,
-     "loop_time_s": 7.09
+     "loop_time_s": 6.93
     },
     {
      "tokens": 3276800,
      "updates": 100,
      "train_loss_interval_mean": 2.4285,
      "val_loss": 2.4009,
-     "loop_time_s": 9.48
+     "loop_time_s": 9.24
     },
     {
      "tokens": 4096000,
      "updates": 125,
      "train_loss_interval_mean": 2.3685,
      "val_loss": 2.3537,
-     "loop_time_s": 11.92
+     "loop_time_s": 11.55
     },
     {
      "tokens": 4915200,
      "updates": 150,
      "train_loss_interval_mean": 2.3086,
-     "val_loss": 2.2934,
-     "loop_time_s": 14.35
+     "val_loss": 2.2935,
+     "loop_time_s": 13.85
     },
     {
      "tokens": 5734400,
      "updates": 175,
-     "train_loss_interval_mean": 2.2509,
-     "val_loss": 2.258,
-     "loop_time_s": 16.77
+     "train_loss_interval_mean": 2.251,
+     "val_loss": 2.2602,
+     "loop_time_s": 16.18
     },
     {
      "tokens": 6553600,
      "updates": 200,
-     "train_loss_interval_mean": 2.2041,
-     "val_loss": 2.2199,
-     "loop_time_s": 19.2
+     "train_loss_interval_mean": 2.2021,
+     "val_loss": 2.215,
+     "loop_time_s": 18.53
     },
     {
      "tokens": 7372800,
      "updates": 225,
-     "train_loss_interval_mean": 2.1592,
-     "val_loss": 2.1756,
-     "loop_time_s": 21.64
+     "train_loss_interval_mean": 2.1555,
+     "val_loss": 2.1768,
+     "loop_time_s": 20.9
     },
     {
      "tokens": 8192000,
      "updates": 250,
-     "train_loss_interval_mean": 2.1128,
-     "val_loss": 2.1438,
-     "loop_time_s": 24.12
+     "train_loss_interval_mean": 2.1074,
+     "val_loss": 2.1451,
+     "loop_time_s": 23.24
     },
     {
      "tokens": 9011200,
      "updates": 275,
-     "train_loss_interval_mean": 2.0681,
-     "val_loss": 2.1165,
-     "loop_time_s": 26.6
+     "train_loss_interval_mean": 2.0613,
+     "val_loss": 2.1125,
+     "loop_time_s": 25.59
     },
     {
      "tokens": 9830400,
      "updates": 300,
-     "train_loss_interval_mean": 2.0277,
-     "val_loss": 2.0847,
-     "loop_time_s": 29.07
+     "train_loss_interval_mean": 2.0234,
+     "val_loss": 2.0843,
+     "loop_time_s": 27.92
     },
     {
      "tokens": 10649600,
      "updates": 325,
-     "train_loss_interval_mean": 1.9874,
-     "val_loss": 2.0559,
-     "loop_time_s": 31.54
+     "train_loss_interval_mean": 1.985,
+     "val_loss": 2.056,
+     "loop_time_s": 30.27
     },
     {
      "tokens": 11468800,
      "updates": 350,
-     "train_loss_interval_mean": 1.9516,
-     "val_loss": 2.0339,
-     "loop_time_s": 34.04
+     "train_loss_interval_mean": 1.9495,
+     "val_loss": 2.0341,
+     "loop_time_s": 32.67
     },
     {
      "tokens": 12288000,
      "updates": 375,
-     "train_loss_interval_mean": 1.9249,
-     "val_loss": 2.017,
-     "loop_time_s": 36.57
+     "train_loss_interval_mean": 1.9227,
+     "val_loss": 2.0114,
+     "loop_time_s": 35.02
     },
     {
      "tokens": 13107200,
      "updates": 400,
-     "train_loss_interval_mean": 1.9032,
-     "val_loss": 1.9988,
-     "loop_time_s": 39.13
+     "train_loss_interval_mean": 1.9008,
+     "val_loss": 1.9956,
+     "loop_time_s": 37.37
     },
     {
      "tokens": 13926400,
      "updates": 425,
-     "train_loss_interval_mean": 1.8811,
-     "val_loss": 1.982,
-     "loop_time_s": 41.66
+     "train_loss_interval_mean": 1.8784,
+     "val_loss": 1.9812,
+     "loop_time_s": 39.72
     },
     {
      "tokens": 14745600,
      "updates": 450,
-     "train_loss_interval_mean": 1.8662,
-     "val_loss": 1.9687,
-     "loop_time_s": 44.21
+     "train_loss_interval_mean": 1.8644,
+     "val_loss": 1.9684,
+     "loop_time_s": 42.09
     },
     {
      "tokens": 15564800,
      "updates": 475,
-     "train_loss_interval_mean": 1.8499,
-     "val_loss": 1.9599,
-     "loop_time_s": 46.77
+     "train_loss_interval_mean": 1.8481,
+     "val_loss": 1.9581,
+     "loop_time_s": 44.51
     },
     {
      "tokens": 16384000,
      "updates": 500,
-     "train_loss_interval_mean": 1.8445,
-     "val_loss": 1.9516,
-     "loop_time_s": 49.38
+     "train_loss_interval_mean": 1.8431,
+     "val_loss": 1.9503,
+     "loop_time_s": 46.91
     }
    ]
   },
@@ -346,155 +346,157 @@
    "outer_momentum": 0.9,
    "sync_rounds": 500,
    "tokens": 16384000,
-   "final_val_loss": 2.6363,
+   "final_val_loss": 2.6362,
    "computed_bytes_workers_to_server_fp32_per_worker": 1652736000,
-   "loop_time_s_single_gpu_simulation": 61.71,
+   "loop_time_s_single_gpu_simulation": 69.25,
    "checks_passed": {
     "copy_exact": 500,
-    "average_exact": 0,
-    "adam_state_carried": 500
+    "adam_moments_preserved": 499,
+    "adam_step_counter": 500,
+    "average_within_tolerance": 0,
+    "same_lr_across_workers": 500
    },
-   "final_weights_sha256": "614109ce114ec3a7504fa21e52dd9e71b3fb5d481e14072e0ba44daec87b7593",
+   "final_weights_sha256": "9deb2da4f17c4625b84460cb6647dc7421a1cfc5e565fe55021bdb639587364a",
    "history": [
     {
      "tokens": 819200,
      "syncs": 25,
-     "train_loss_interval_mean": 3.4763,
-     "val_loss": 3.1924,
-     "loop_time_s": 3.28
+     "train_loss_interval_mean": 3.4798,
+     "val_loss": 3.1881,
+     "loop_time_s": 3.41
     },
     {
      "tokens": 1638400,
      "syncs": 50,
-     "train_loss_interval_mean": 3.1531,
-     "val_loss": 3.2766,
-     "loop_time_s": 6.38
+     "train_loss_interval_mean": 3.1463,
+     "val_loss": 3.1819,
+     "loop_time_s": 6.77
     },
     {
      "tokens": 2457600,
      "syncs": 75,
-     "train_loss_interval_mean": 3.2676,
-     "val_loss": 3.2767,
-     "loop_time_s": 9.48
+     "train_loss_interval_mean": 3.2697,
+     "val_loss": 3.3993,
+     "loop_time_s": 10.37
     },
     {
      "tokens": 3276800,
      "syncs": 100,
-     "train_loss_interval_mean": 3.2682,
-     "val_loss": 3.1812,
-     "loop_time_s": 12.63
+     "train_loss_interval_mean": 3.2453,
+     "val_loss": 3.2061,
+     "loop_time_s": 13.89
     },
     {
      "tokens": 4096000,
      "syncs": 125,
-     "train_loss_interval_mean": 3.1218,
-     "val_loss": 3.0227,
-     "loop_time_s": 15.81
+     "train_loss_interval_mean": 3.148,
+     "val_loss": 3.1207,
+     "loop_time_s": 17.34
     },
     {
      "tokens": 4915200,
      "syncs": 150,
-     "train_loss_interval_mean": 3.0282,
-     "val_loss": 2.9915,
-     "loop_time_s": 18.9
+     "train_loss_interval_mean": 2.9811,
+     "val_loss": 2.978,
+     "loop_time_s": 20.75
     },
     {
      "tokens": 5734400,
      "syncs": 175,
-     "train_loss_interval_mean": 2.9748,
-     "val_loss": 2.9785,
-     "loop_time_s": 21.98
+     "train_loss_interval_mean": 2.9356,
+     "val_loss": 2.936,
+     "loop_time_s": 24.44
     },
     {
      "tokens": 6553600,
      "syncs": 200,
-     "train_loss_interval_mean": 2.9311,
-     "val_loss": 2.9117,
-     "loop_time_s": 25.1
+     "train_loss_interval_mean": 2.9144,
+     "val_loss": 2.8986,
+     "loop_time_s": 27.83
     },
     {
      "tokens": 7372800,
      "syncs": 225,
-     "train_loss_interval_mean": 2.9151,
-     "val_loss": 2.9211,
-     "loop_time_s": 28.26
+     "train_loss_interval_mean": 2.8864,
+     "val_loss": 2.9143,
+     "loop_time_s": 31.19
     },
     {
      "tokens": 8192000,
      "syncs": 250,
-     "train_loss_interval_mean": 2.8818,
-     "val_loss": 2.873,
-     "loop_time_s": 31.29
+     "train_loss_interval_mean": 2.869,
+     "val_loss": 2.8647,
+     "loop_time_s": 34.65
     },
     {
      "tokens": 9011200,
      "syncs": 275,
-     "train_loss_interval_mean": 2.8631,
-     "val_loss": 2.8332,
-     "loop_time_s": 34.33
+     "train_loss_interval_mean": 2.8413,
+     "val_loss": 2.8488,
+     "loop_time_s": 38.23
     },
     {
      "tokens": 9830400,
      "syncs": 300,
-     "train_loss_interval_mean": 2.8203,
-     "val_loss": 2.7868,
-     "loop_time_s": 37.38
+     "train_loss_interval_mean": 2.8038,
+     "val_loss": 2.8029,
+     "loop_time_s": 41.62
     },
     {
      "tokens": 10649600,
      "syncs": 325,
-     "train_loss_interval_mean": 2.7925,
-     "val_loss": 2.7562,
-     "loop_time_s": 40.53
+     "train_loss_interval_mean": 2.7655,
+     "val_loss": 2.7566,
+     "loop_time_s": 45.02
     },
     {
      "tokens": 11468800,
      "syncs": 350,
-     "train_loss_interval_mean": 2.7593,
-     "val_loss": 2.7432,
-     "loop_time_s": 43.53
+     "train_loss_interval_mean": 2.735,
+     "val_loss": 2.732,
+     "loop_time_s": 48.63
     },
     {
      "tokens": 12288000,
      "syncs": 375,
-     "train_loss_interval_mean": 2.7279,
-     "val_loss": 2.7274,
-     "loop_time_s": 46.53
+     "train_loss_interval_mean": 2.7145,
+     "val_loss": 2.7012,
+     "loop_time_s": 52.07
     },
     {
      "tokens": 13107200,
      "syncs": 400,
-     "train_loss_interval_mean": 2.704,
-     "val_loss": 2.6947,
-     "loop_time_s": 49.53
+     "train_loss_interval_mean": 2.6914,
+     "val_loss": 2.6957,
+     "loop_time_s": 55.43
     },
     {
      "tokens": 13926400,
      "syncs": 425,
-     "train_loss_interval_mean": 2.6823,
-     "val_loss": 2.6767,
-     "loop_time_s": 52.7
+     "train_loss_interval_mean": 2.6699,
+     "val_loss": 2.6755,
+     "loop_time_s": 58.82
     },
     {
      "tokens": 14745600,
      "syncs": 450,
-     "train_loss_interval_mean": 2.6707,
-     "val_loss": 2.6538,
-     "loop_time_s": 55.68
+     "train_loss_interval_mean": 2.6601,
+     "val_loss": 2.6572,
+     "loop_time_s": 62.49
     },
     {
      "tokens": 15564800,
      "syncs": 475,
-     "train_loss_interval_mean": 2.6583,
-     "val_loss": 2.639,
-     "loop_time_s": 58.69
+     "train_loss_interval_mean": 2.6509,
+     "val_loss": 2.642,
+     "loop_time_s": 65.87
     },
     {
      "tokens": 16384000,
      "syncs": 500,
-     "train_loss_interval_mean": 2.6427,
-     "val_loss": 2.6363,
-     "loop_time_s": 61.71
+     "train_loss_interval_mean": 2.6393,
+     "val_loss": 2.6362,
+     "loop_time_s": 69.25
     }
    ]
   },
@@ -505,155 +507,157 @@
    "outer_momentum": 0.9,
    "sync_rounds": 50,
    "tokens": 16384000,
-   "final_val_loss": 1.986,
+   "final_val_loss": 1.9918,
    "computed_bytes_workers_to_server_fp32_per_worker": 165273600,
-   "loop_time_s_single_gpu_simulation": 55.5,
+   "loop_time_s_single_gpu_simulation": 55.92,
    "checks_passed": {
     "copy_exact": 50,
-    "average_exact": 0,
-    "adam_state_carried": 50
+    "adam_moments_preserved": 49,
+    "adam_step_counter": 50,
+    "average_within_tolerance": 0,
+    "same_lr_across_workers": 50
    },
-   "final_weights_sha256": "b7ea4513cdd0f075f0f13c4c083fa5aee194d4121f1f357c9ee385718a65e4ef",
+   "final_weights_sha256": "e519f0dc8c835a5d5cb1878006f2c98c436e58f8e3724a5c830be85fd8a564bb",
    "history": [
     {
      "tokens": 983040,
      "syncs": 3,
-     "train_loss_interval_mean": 3.358,
-     "val_loss": 2.722,
-     "loop_time_s": 3.29
+     "train_loss_interval_mean": 3.4367,
+     "val_loss": 2.7601,
+     "loop_time_s": 3.24
     },
     {
      "tokens": 1638400,
      "syncs": 5,
-     "train_loss_interval_mean": 2.6199,
-     "val_loss": 2.5517,
-     "loop_time_s": 5.51
+     "train_loss_interval_mean": 2.6477,
+     "val_loss": 2.5734,
+     "loop_time_s": 5.53
     },
     {
      "tokens": 2621440,
      "syncs": 8,
-     "train_loss_interval_mean": 2.5102,
-     "val_loss": 2.4777,
-     "loop_time_s": 8.76
+     "train_loss_interval_mean": 2.5285,
+     "val_loss": 2.5048,
+     "loop_time_s": 8.79
     },
     {
      "tokens": 3276800,
      "syncs": 10,
-     "train_loss_interval_mean": 2.4542,
-     "val_loss": 2.4374,
-     "loop_time_s": 11.0
+     "train_loss_interval_mean": 2.4709,
+     "val_loss": 2.4531,
+     "loop_time_s": 11.02
     },
     {
      "tokens": 4259840,
      "syncs": 13,
-     "train_loss_interval_mean": 2.4097,
-     "val_loss": 2.3794,
-     "loop_time_s": 14.3
+     "train_loss_interval_mean": 2.4256,
+     "val_loss": 2.3882,
+     "loop_time_s": 14.29
     },
     {
      "tokens": 4915200,
      "syncs": 15,
-     "train_loss_interval_mean": 2.3577,
-     "val_loss": 2.343,
-     "loop_time_s": 16.57
+     "train_loss_interval_mean": 2.3703,
+     "val_loss": 2.3608,
+     "loop_time_s": 16.59
     },
     {
      "tokens": 5898240,
      "syncs": 18,
-     "train_loss_interval_mean": 2.3002,
-     "val_loss": 2.2947,
-     "loop_time_s": 19.85
+     "train_loss_interval_mean": 2.3109,
+     "val_loss": 2.3012,
+     "loop_time_s": 19.92
     },
     {
      "tokens": 6553600,
      "syncs": 20,
-     "train_loss_interval_mean": 2.2495,
-     "val_loss": 2.2627,
-     "loop_time_s": 22.09
+     "train_loss_interval_mean": 2.2578,
+     "val_loss": 2.2708,
+     "loop_time_s": 22.17
     },
     {
      "tokens": 7536640,
      "syncs": 23,
-     "train_loss_interval_mean": 2.2002,
-     "val_loss": 2.2113,
-     "loop_time_s": 25.38
+     "train_loss_interval_mean": 2.2087,
+     "val_loss": 2.2158,
+     "loop_time_s": 25.46
     },
     {
      "tokens": 8192000,
      "syncs": 25,
-     "train_loss_interval_mean": 2.1525,
-     "val_loss": 2.1769,
-     "loop_time_s": 27.67
+     "train_loss_interval_mean": 2.161,
+     "val_loss": 2.1872,
+     "loop_time_s": 27.71
     },
     {
      "tokens": 9175040,
      "syncs": 28,
-     "train_loss_interval_mean": 2.1043,
-     "val_loss": 2.1459,
-     "loop_time_s": 30.98
+     "train_loss_interval_mean": 2.1177,
+     "val_loss": 2.1498,
+     "loop_time_s": 31.1
     },
     {
      "tokens": 9830400,
      "syncs": 30,
-     "train_loss_interval_mean": 2.06,
-     "val_loss": 2.1138,
-     "loop_time_s": 33.22
+     "train_loss_interval_mean": 2.0748,
+     "val_loss": 2.1259,
+     "loop_time_s": 33.36
     },
     {
      "tokens": 10813440,
      "syncs": 33,
-     "train_loss_interval_mean": 2.0218,
-     "val_loss": 2.079,
-     "loop_time_s": 36.51
+     "train_loss_interval_mean": 2.0396,
+     "val_loss": 2.0918,
+     "loop_time_s": 36.68
     },
     {
      "tokens": 11468800,
      "syncs": 35,
-     "train_loss_interval_mean": 1.9853,
-     "val_loss": 2.0633,
-     "loop_time_s": 38.77
+     "train_loss_interval_mean": 2.0051,
+     "val_loss": 2.0796,
+     "loop_time_s": 38.95
     },
     {
      "tokens": 12451840,
      "syncs": 38,
-     "train_loss_interval_mean": 1.9574,
-     "val_loss": 2.0414,
-     "loop_time_s": 42.11
+     "train_loss_interval_mean": 1.9795,
+     "val_loss": 2.0517,
+     "loop_time_s": 42.31
     },
     {
      "tokens": 13107200,
      "syncs": 40,
-     "train_loss_interval_mean": 1.932,
-     "val_loss": 2.0364,
-     "loop_time_s": 44.38
+     "train_loss_interval_mean": 1.9519,
+     "val_loss": 2.0415,
+     "loop_time_s": 44.62
     },
     {
      "tokens": 14090240,
      "syncs": 43,
-     "train_loss_interval_mean": 1.9042,
-     "val_loss": 2.0168,
-     "loop_time_s": 47.66
+     "train_loss_interval_mean": 1.9254,
+     "val_loss": 2.0234,
+     "loop_time_s": 47.96
     },
     {
      "tokens": 14745600,
      "syncs": 45,
-     "train_loss_interval_mean": 1.8804,
-     "val_loss": 2.0059,
-     "loop_time_s": 49.91
+     "train_loss_interval_mean": 1.9031,
+     "val_loss": 2.0149,
+     "loop_time_s": 50.24
     },
     {
      "tokens": 15728640,
      "syncs": 48,
-     "train_loss_interval_mean": 1.8675,
-     "val_loss": 1.9927,
-     "loop_time_s": 53.25
+     "train_loss_interval_mean": 1.8898,
+     "val_loss": 1.9971,
+     "loop_time_s": 53.59
     },
     {
      "tokens": 16384000,
      "syncs": 50,
-     "train_loss_interval_mean": 1.8484,
-     "val_loss": 1.986,
-     "loop_time_s": 55.5
+     "train_loss_interval_mean": 1.8702,
+     "val_loss": 1.9918,
+     "loop_time_s": 55.92
     }
    ]
   },
@@ -664,85 +668,87 @@
    "outer_momentum": 0.9,
    "sync_rounds": 10,
    "tokens": 16384000,
-   "final_val_loss": 2.0976,
+   "final_val_loss": 2.1135,
    "computed_bytes_workers_to_server_fp32_per_worker": 33054720,
-   "loop_time_s_single_gpu_simulation": 52.97,
+   "loop_time_s_single_gpu_simulation": 54.11,
    "checks_passed": {
     "copy_exact": 10,
-    "average_exact": 0,
-    "adam_state_carried": 10
+    "adam_moments_preserved": 9,
+    "adam_step_counter": 10,
+    "average_within_tolerance": 0,
+    "same_lr_across_workers": 10
    },
-   "final_weights_sha256": "9e835260be4160aff9554d958d37742f163f167244ed82179eb1619b6920f760",
+   "final_weights_sha256": "486a315cb2588af3dc99013f291f7838b22c903396bb45d138bfa449fc2ed34d",
    "history": [
     {
      "tokens": 1638400,
      "syncs": 1,
-     "train_loss_interval_mean": 3.0768,
-     "val_loss": 2.5464,
-     "loop_time_s": 5.28
+     "train_loss_interval_mean": 3.1448,
+     "val_loss": 2.5606,
+     "loop_time_s": 5.31
     },
     {
      "tokens": 3276800,
      "syncs": 2,
-     "train_loss_interval_mean": 2.4826,
-     "val_loss": 2.7025,
-     "loop_time_s": 10.61
+     "train_loss_interval_mean": 2.4903,
+     "val_loss": 2.7153,
+     "loop_time_s": 10.69
     },
     {
      "tokens": 4915200,
      "syncs": 3,
-     "train_loss_interval_mean": 2.4127,
-     "val_loss": 2.558,
-     "loop_time_s": 15.89
+     "train_loss_interval_mean": 2.4198,
+     "val_loss": 2.5532,
+     "loop_time_s": 16.11
     },
     {
      "tokens": 6553600,
      "syncs": 4,
-     "train_loss_interval_mean": 2.3272,
-     "val_loss": 2.4034,
-     "loop_time_s": 21.17
+     "train_loss_interval_mean": 2.34,
+     "val_loss": 2.4037,
+     "loop_time_s": 21.49
     },
     {
      "tokens": 8192000,
      "syncs": 5,
-     "train_loss_interval_mean": 2.2522,
-     "val_loss": 2.3328,
-     "loop_time_s": 26.49
+     "train_loss_interval_mean": 2.2647,
+     "val_loss": 2.3518,
+     "loop_time_s": 26.92
     },
     {
      "tokens": 9830400,
      "syncs": 6,
-     "train_loss_interval_mean": 2.1932,
-     "val_loss": 2.2575,
-     "loop_time_s": 31.78
+     "train_loss_interval_mean": 2.2053,
+     "val_loss": 2.2751,
+     "loop_time_s": 32.33
     },
     {
      "tokens": 11468800,
      "syncs": 7,
-     "train_loss_interval_mean": 2.1342,
-     "val_loss": 2.2059,
-     "loop_time_s": 37.11
+     "train_loss_interval_mean": 2.1455,
+     "val_loss": 2.22,
+     "loop_time_s": 37.79
     },
     {
      "tokens": 13107200,
      "syncs": 8,
-     "train_loss_interval_mean": 2.0887,
-     "val_loss": 2.1586,
-     "loop_time_s": 42.38
+     "train_loss_interval_mean": 2.0997,
+     "val_loss": 2.1777,
+     "loop_time_s": 43.2
     },
     {
      "tokens": 14745600,
      "syncs": 9,
-     "train_loss_interval_mean": 2.0476,
-     "val_loss": 2.1173,
-     "loop_time_s": 47.68
+     "train_loss_interval_mean": 2.0584,
+     "val_loss": 2.1363,
+     "loop_time_s": 48.64
     },
     {
      "tokens": 16384000,
      "syncs": 10,
-     "train_loss_interval_mean": 2.022,
-     "val_loss": 2.0976,
-     "loop_time_s": 52.97
+     "train_loss_interval_mean": 2.0326,
+     "val_loss": 2.1135,
+     "loop_time_s": 54.11
     }
    ]
   },
@@ -753,155 +759,157 @@
    "outer_momentum": 0.0,
    "sync_rounds": 500,
    "tokens": 16384000,
-   "final_val_loss": 2.0106,
+   "final_val_loss": 2.017,
    "computed_bytes_workers_to_server_fp32_per_worker": 1652736000,
-   "loop_time_s_single_gpu_simulation": 65.35,
+   "loop_time_s_single_gpu_simulation": 75.98,
    "checks_passed": {
     "copy_exact": 500,
-    "average_exact": 500,
-    "adam_state_carried": 500
+    "adam_moments_preserved": 499,
+    "adam_step_counter": 500,
+    "average_within_tolerance": 500,
+    "same_lr_across_workers": 500
    },
-   "final_weights_sha256": "c3b9b97f97b11282f73ba34c918a583cfdefa4d7de53ef02c5bb212ef452c1bb",
+   "final_weights_sha256": "95cf8ba2978daaad6196d2b42df89d44a3daa72965482ace0142c92482b6a095",
    "history": [
     {
      "tokens": 819200,
      "syncs": 25,
-     "train_loss_interval_mean": 3.5454,
-     "val_loss": 2.9587,
-     "loop_time_s": 3.25
+     "train_loss_interval_mean": 3.5674,
+     "val_loss": 2.9709,
+     "loop_time_s": 3.72
     },
     {
      "tokens": 1638400,
      "syncs": 50,
-     "train_loss_interval_mean": 2.7027,
-     "val_loss": 2.5629,
-     "loop_time_s": 6.55
+     "train_loss_interval_mean": 2.7104,
+     "val_loss": 2.5672,
+     "loop_time_s": 7.57
     },
     {
      "tokens": 2457600,
      "syncs": 75,
-     "train_loss_interval_mean": 2.5095,
-     "val_loss": 2.4703,
-     "loop_time_s": 9.89
+     "train_loss_interval_mean": 2.5092,
+     "val_loss": 2.4656,
+     "loop_time_s": 11.4
     },
     {
      "tokens": 3276800,
      "syncs": 100,
-     "train_loss_interval_mean": 2.4307,
-     "val_loss": 2.4113,
-     "loop_time_s": 13.09
+     "train_loss_interval_mean": 2.4315,
+     "val_loss": 2.415,
+     "loop_time_s": 15.11
     },
     {
      "tokens": 4096000,
      "syncs": 125,
-     "train_loss_interval_mean": 2.3832,
-     "val_loss": 2.3721,
-     "loop_time_s": 16.3
+     "train_loss_interval_mean": 2.3842,
+     "val_loss": 2.3698,
+     "loop_time_s": 18.81
     },
     {
      "tokens": 4915200,
      "syncs": 150,
-     "train_loss_interval_mean": 2.3308,
-     "val_loss": 2.3217,
-     "loop_time_s": 19.61
+     "train_loss_interval_mean": 2.3342,
+     "val_loss": 2.3231,
+     "loop_time_s": 22.78
     },
     {
      "tokens": 5734400,
      "syncs": 175,
-     "train_loss_interval_mean": 2.2806,
-     "val_loss": 2.2767,
-     "loop_time_s": 22.93
+     "train_loss_interval_mean": 2.2827,
+     "val_loss": 2.2781,
+     "loop_time_s": 26.51
     },
     {
      "tokens": 6553600,
      "syncs": 200,
-     "train_loss_interval_mean": 2.239,
-     "val_loss": 2.2665,
-     "loop_time_s": 26.15
+     "train_loss_interval_mean": 2.2413,
+     "val_loss": 2.2487,
+     "loop_time_s": 30.22
     },
     {
      "tokens": 7372800,
      "syncs": 225,
-     "train_loss_interval_mean": 2.205,
-     "val_loss": 2.2064,
-     "loop_time_s": 29.35
+     "train_loss_interval_mean": 2.2067,
+     "val_loss": 2.2149,
+     "loop_time_s": 34.24
     },
     {
      "tokens": 8192000,
      "syncs": 250,
-     "train_loss_interval_mean": 2.1593,
-     "val_loss": 2.1793,
-     "loop_time_s": 32.72
+     "train_loss_interval_mean": 2.1629,
+     "val_loss": 2.1801,
+     "loop_time_s": 37.94
     },
     {
      "tokens": 9011200,
      "syncs": 275,
-     "train_loss_interval_mean": 2.1235,
-     "val_loss": 2.149,
-     "loop_time_s": 35.98
+     "train_loss_interval_mean": 2.1299,
+     "val_loss": 2.1529,
+     "loop_time_s": 41.65
     },
     {
      "tokens": 9830400,
      "syncs": 300,
-     "train_loss_interval_mean": 2.0859,
-     "val_loss": 2.1207,
-     "loop_time_s": 39.2
+     "train_loss_interval_mean": 2.0895,
+     "val_loss": 2.1215,
+     "loop_time_s": 45.56
     },
     {
      "tokens": 10649600,
      "syncs": 325,
-     "train_loss_interval_mean": 2.0514,
-     "val_loss": 2.095,
-     "loop_time_s": 42.42
+     "train_loss_interval_mean": 2.0554,
+     "val_loss": 2.0979,
+     "loop_time_s": 49.41
     },
     {
      "tokens": 11468800,
      "syncs": 350,
-     "train_loss_interval_mean": 2.0258,
-     "val_loss": 2.0763,
-     "loop_time_s": 45.81
+     "train_loss_interval_mean": 2.0295,
+     "val_loss": 2.079,
+     "loop_time_s": 53.11
     },
     {
      "tokens": 12288000,
      "syncs": 375,
-     "train_loss_interval_mean": 2.0041,
-     "val_loss": 2.0631,
-     "loop_time_s": 49.05
+     "train_loss_interval_mean": 2.0084,
+     "val_loss": 2.067,
+     "loop_time_s": 56.83
     },
     {
      "tokens": 13107200,
      "syncs": 400,
-     "train_loss_interval_mean": 1.9848,
-     "val_loss": 2.0448,
-     "loop_time_s": 52.26
+     "train_loss_interval_mean": 1.9896,
+     "val_loss": 2.0509,
+     "loop_time_s": 60.8
     },
     {
      "tokens": 13926400,
      "syncs": 425,
-     "train_loss_interval_mean": 1.964,
-     "val_loss": 2.029,
-     "loop_time_s": 55.48
+     "train_loss_interval_mean": 1.9694,
+     "val_loss": 2.0342,
+     "loop_time_s": 64.53
     },
     {
      "tokens": 14745600,
      "syncs": 450,
-     "train_loss_interval_mean": 1.9505,
-     "val_loss": 2.0237,
-     "loop_time_s": 58.92
+     "train_loss_interval_mean": 1.9552,
+     "val_loss": 2.0272,
+     "loop_time_s": 68.24
     },
     {
      "tokens": 15564800,
      "syncs": 475,
-     "train_loss_interval_mean": 1.9437,
-     "val_loss": 2.0148,
-     "loop_time_s": 62.13
+     "train_loss_interval_mean": 1.9483,
+     "val_loss": 2.0197,
+     "loop_time_s": 72.25
     },
     {
      "tokens": 16384000,
      "syncs": 500,
-     "train_loss_interval_mean": 1.9344,
-     "val_loss": 2.0106,
-     "loop_time_s": 65.35
+     "train_loss_interval_mean": 1.9386,
+     "val_loss": 2.017,
+     "loop_time_s": 75.98
     }
    ]
   },
@@ -912,155 +920,157 @@
    "outer_momentum": 0.0,
    "sync_rounds": 50,
    "tokens": 16384000,
-   "final_val_loss": 2.0472,
+   "final_val_loss": 2.0566,
    "computed_bytes_workers_to_server_fp32_per_worker": 165273600,
-   "loop_time_s_single_gpu_simulation": 55.73,
+   "loop_time_s_single_gpu_simulation": 58.21,
    "checks_passed": {
     "copy_exact": 50,
-    "average_exact": 50,
-    "adam_state_carried": 50
+    "adam_moments_preserved": 49,
+    "adam_step_counter": 50,
+    "average_within_tolerance": 50,
+    "same_lr_across_workers": 50
    },
-   "final_weights_sha256": "775955c12042344fef659f22052e2f5a486e987c4f1451f47cba0be27f1541af",
+   "final_weights_sha256": "5163c07ca7ce77b23e71b8f2ff3aa3ff41226368dac65279199b419c615a8a6d",
    "history": [
     {
      "tokens": 983040,
      "syncs": 3,
-     "train_loss_interval_mean": 3.39,
-     "val_loss": 2.7873,
-     "loop_time_s": 3.29
+     "train_loss_interval_mean": 3.4578,
+     "val_loss": 2.8213,
+     "loop_time_s": 3.42
     },
     {
      "tokens": 1638400,
      "syncs": 5,
-     "train_loss_interval_mean": 2.6525,
-     "val_loss": 2.5573,
-     "loop_time_s": 5.59
+     "train_loss_interval_mean": 2.6713,
+     "val_loss": 2.5688,
+     "loop_time_s": 5.75
     },
     {
      "tokens": 2621440,
      "syncs": 8,
-     "train_loss_interval_mean": 2.5084,
-     "val_loss": 2.4493,
-     "loop_time_s": 8.89
+     "train_loss_interval_mean": 2.5174,
+     "val_loss": 2.456,
+     "loop_time_s": 9.28
     },
     {
      "tokens": 3276800,
      "syncs": 10,
-     "train_loss_interval_mean": 2.4394,
-     "val_loss": 2.4219,
-     "loop_time_s": 11.15
+     "train_loss_interval_mean": 2.4476,
+     "val_loss": 2.4215,
+     "loop_time_s": 11.61
     },
     {
      "tokens": 4259840,
      "syncs": 13,
-     "train_loss_interval_mean": 2.4003,
-     "val_loss": 2.3717,
-     "loop_time_s": 14.44
+     "train_loss_interval_mean": 2.4064,
+     "val_loss": 2.3754,
+     "loop_time_s": 15.07
     },
     {
      "tokens": 4915200,
      "syncs": 15,
-     "train_loss_interval_mean": 2.3566,
-     "val_loss": 2.3362,
-     "loop_time_s": 16.72
+     "train_loss_interval_mean": 2.3611,
+     "val_loss": 2.3407,
+     "loop_time_s": 17.42
     },
     {
      "tokens": 5898240,
      "syncs": 18,
-     "train_loss_interval_mean": 2.3103,
-     "val_loss": 2.2865,
-     "loop_time_s": 20.06
+     "train_loss_interval_mean": 2.3168,
+     "val_loss": 2.2927,
+     "loop_time_s": 20.96
     },
     {
      "tokens": 6553600,
      "syncs": 20,
-     "train_loss_interval_mean": 2.2683,
-     "val_loss": 2.2636,
-     "loop_time_s": 22.32
+     "train_loss_interval_mean": 2.2757,
+     "val_loss": 2.2712,
+     "loop_time_s": 23.31
     },
     {
      "tokens": 7536640,
      "syncs": 23,
-     "train_loss_interval_mean": 2.2355,
-     "val_loss": 2.2292,
-     "loop_time_s": 25.62
+     "train_loss_interval_mean": 2.2419,
+     "val_loss": 2.237,
+     "loop_time_s": 26.75
     },
     {
      "tokens": 8192000,
      "syncs": 25,
-     "train_loss_interval_mean": 2.2006,
-     "val_loss": 2.2051,
-     "loop_time_s": 27.86
+     "train_loss_interval_mean": 2.2077,
+     "val_loss": 2.2135,
+     "loop_time_s": 29.11
     },
     {
      "tokens": 9175040,
      "syncs": 28,
-     "train_loss_interval_mean": 2.1675,
-     "val_loss": 2.1743,
-     "loop_time_s": 31.22
+     "train_loss_interval_mean": 2.1771,
+     "val_loss": 2.1853,
+     "loop_time_s": 32.59
     },
     {
      "tokens": 9830400,
      "syncs": 30,
-     "train_loss_interval_mean": 2.1323,
-     "val_loss": 2.149,
-     "loop_time_s": 33.48
+     "train_loss_interval_mean": 2.1427,
+     "val_loss": 2.1604,
+     "loop_time_s": 34.99
     },
     {
      "tokens": 10813440,
      "syncs": 33,
-     "train_loss_interval_mean": 2.1013,
-     "val_loss": 2.1216,
-     "loop_time_s": 36.77
+     "train_loss_interval_mean": 2.1118,
+     "val_loss": 2.132,
+     "loop_time_s": 38.43
     },
     {
      "tokens": 11468800,
      "syncs": 35,
-     "train_loss_interval_mean": 2.072,
-     "val_loss": 2.1074,
-     "loop_time_s": 39.02
+     "train_loss_interval_mean": 2.0837,
+     "val_loss": 2.1185,
+     "loop_time_s": 40.77
     },
     {
      "tokens": 12451840,
      "syncs": 38,
-     "train_loss_interval_mean": 2.051,
-     "val_loss": 2.0869,
-     "loop_time_s": 42.33
+     "train_loss_interval_mean": 2.0621,
+     "val_loss": 2.0986,
+     "loop_time_s": 44.22
     },
     {
      "tokens": 13107200,
      "syncs": 40,
-     "train_loss_interval_mean": 2.0312,
-     "val_loss": 2.0746,
-     "loop_time_s": 44.62
+     "train_loss_interval_mean": 2.0414,
+     "val_loss": 2.0873,
+     "loop_time_s": 46.62
     },
     {
      "tokens": 14090240,
      "syncs": 43,
-     "train_loss_interval_mean": 2.0107,
-     "val_loss": 2.0628,
-     "loop_time_s": 47.91
+     "train_loss_interval_mean": 2.0207,
+     "val_loss": 2.0752,
+     "loop_time_s": 50.06
     },
     {
      "tokens": 14745600,
      "syncs": 45,
-     "train_loss_interval_mean": 1.9957,
-     "val_loss": 2.0565,
-     "loop_time_s": 50.15
+     "train_loss_interval_mean": 2.0059,
+     "val_loss": 2.0671,
+     "loop_time_s": 52.4
     },
     {
      "tokens": 15728640,
      "syncs": 48,
-     "train_loss_interval_mean": 1.9894,
-     "val_loss": 2.0473,
-     "loop_time_s": 53.43
+     "train_loss_interval_mean": 1.9989,
+     "val_loss": 2.0588,
+     "loop_time_s": 55.83
     },
     {
      "tokens": 16384000,
      "syncs": 50,
-     "train_loss_interval_mean": 1.9785,
-     "val_loss": 2.0472,
-     "loop_time_s": 55.73
+     "train_loss_interval_mean": 1.9876,
+     "val_loss": 2.0566,
+     "loop_time_s": 58.21
     }
    ]
   },
@@ -1071,85 +1081,87 @@
    "outer_momentum": 0.0,
    "sync_rounds": 10,
    "tokens": 16384000,
-   "final_val_loss": 2.0689,
+   "final_val_loss": 2.0695,
    "computed_bytes_workers_to_server_fp32_per_worker": 33054720,
-   "loop_time_s_single_gpu_simulation": 53.16,
+   "loop_time_s_single_gpu_simulation": 54.81,
    "checks_passed": {
     "copy_exact": 10,
-    "average_exact": 10,
-    "adam_state_carried": 10
+    "adam_moments_preserved": 9,
+    "adam_step_counter": 10,
+    "average_within_tolerance": 10,
+    "same_lr_across_workers": 10
    },
-   "final_weights_sha256": "784eb8949aca29796e8c56a65d44a98ebd6a44863d8d01df3af5abe0cb3bd04d",
+   "final_weights_sha256": "15ed7280ad246933c1a472e2c934e305ff3d40fc86d1c687f347cb1d6c1123f5",
    "history": [
     {
      "tokens": 1638400,
      "syncs": 1,
-     "train_loss_interval_mean": 3.0768,
-     "val_loss": 2.5801,
-     "loop_time_s": 5.31
+     "train_loss_interval_mean": 3.1448,
+     "val_loss": 2.5703,
+     "loop_time_s": 5.45
     },
     {
      "tokens": 3276800,
      "syncs": 2,
-     "train_loss_interval_mean": 2.4968,
-     "val_loss": 2.4196,
-     "loop_time_s": 10.61
+     "train_loss_interval_mean": 2.4975,
+     "val_loss": 2.4244,
+     "loop_time_s": 10.91
     },
     {
      "tokens": 4915200,
      "syncs": 3,
-     "train_loss_interval_mean": 2.3968,
-     "val_loss": 2.3441,
-     "loop_time_s": 15.96
+     "train_loss_interval_mean": 2.4013,
+     "val_loss": 2.3529,
+     "loop_time_s": 16.41
     },
     {
      "tokens": 6553600,
      "syncs": 4,
-     "train_loss_interval_mean": 2.3098,
-     "val_loss": 2.2763,
-     "loop_time_s": 21.26
+     "train_loss_interval_mean": 2.3167,
+     "val_loss": 2.2789,
+     "loop_time_s": 21.86
     },
     {
      "tokens": 8192000,
      "syncs": 5,
-     "train_loss_interval_mean": 2.2414,
-     "val_loss": 2.2212,
-     "loop_time_s": 26.6
+     "train_loss_interval_mean": 2.2462,
+     "val_loss": 2.2232,
+     "loop_time_s": 27.35
     },
     {
      "tokens": 9830400,
      "syncs": 6,
-     "train_loss_interval_mean": 2.1833,
-     "val_loss": 2.1749,
-     "loop_time_s": 31.9
+     "train_loss_interval_mean": 2.1851,
+     "val_loss": 2.1738,
+     "loop_time_s": 32.82
     },
     {
      "tokens": 11468800,
      "syncs": 7,
-     "train_loss_interval_mean": 2.1267,
-     "val_loss": 2.1336,
-     "loop_time_s": 37.21
+     "train_loss_interval_mean": 2.1248,
+     "val_loss": 2.1329,
+     "loop_time_s": 38.33
     },
     {
      "tokens": 13107200,
      "syncs": 8,
-     "train_loss_interval_mean": 2.0798,
-     "val_loss": 2.1019,
-     "loop_time_s": 42.54
+     "train_loss_interval_mean": 2.0784,
+     "val_loss": 2.1011,
+     "loop_time_s": 43.79
     },
     {
      "tokens": 14745600,
      "syncs": 9,
-     "train_loss_interval_mean": 2.0398,
-     "val_loss": 2.081,
-     "loop_time_s": 47.82
+     "train_loss_interval_mean": 2.0383,
+     "val_loss": 2.0815,
+     "loop_time_s": 49.31
     },
     {
      "tokens": 16384000,
      "syncs": 10,
-     "train_loss_interval_mean": 2.0181,
-     "val_loss": 2.0689,
-     "loop_time_s": 53.16
+     "train_loss_interval_mean": 2.0167,
+     "val_loss": 2.0695,
+     "loop_time_s": 54.81
     }
    ]
   },
@@ -1160,155 +1172,157 @@
    "outer_momentum": 0.0,
    "sync_rounds": 500,
    "tokens": 16384000,
-   "final_val_loss": 2.0786,
+   "final_val_loss": 2.0798,
    "computed_bytes_workers_to_server_fp32_per_worker": 1652736000,
-   "loop_time_s_single_gpu_simulation": 63.0,
+   "loop_time_s_single_gpu_simulation": 71.54,
    "checks_passed": {
     "copy_exact": 500,
-    "average_exact": 0,
-    "adam_state_carried": 500
+    "adam_moments_preserved": 499,
+    "adam_step_counter": 500,
+    "average_within_tolerance": 0,
+    "same_lr_across_workers": 500
    },
-   "final_weights_sha256": "7d95c2aecba797784951dc06c3b1133417e7295322ef6f93e52c13c92be726d2",
+   "final_weights_sha256": "0ee0c901ab194d2d876f5cc33a123794a55bc62e12b65389f65d5d4b42dd416c",
    "history": [
     {
      "tokens": 819200,
      "syncs": 25,
-     "train_loss_interval_mean": 3.6298,
-     "val_loss": 3.0986,
-     "loop_time_s": 3.02
+     "train_loss_interval_mean": 3.6487,
+     "val_loss": 3.1134,
+     "loop_time_s": 3.47
     },
     {
      "tokens": 1638400,
      "syncs": 50,
-     "train_loss_interval_mean": 2.8067,
-     "val_loss": 2.6346,
-     "loop_time_s": 6.02
+     "train_loss_interval_mean": 2.8142,
+     "val_loss": 2.6376,
+     "loop_time_s": 7.05
     },
     {
      "tokens": 2457600,
      "syncs": 75,
-     "train_loss_interval_mean": 2.5621,
-     "val_loss": 2.5128,
-     "loop_time_s": 9.09
+     "train_loss_interval_mean": 2.5638,
+     "val_loss": 2.5143,
+     "loop_time_s": 10.8
     },
     {
      "tokens": 3276800,
      "syncs": 100,
-     "train_loss_interval_mean": 2.469,
-     "val_loss": 2.4445,
-     "loop_time_s": 12.22
+     "train_loss_interval_mean": 2.4692,
+     "val_loss": 2.4467,
+     "loop_time_s": 14.29
     },
     {
      "tokens": 4096000,
      "syncs": 125,
-     "train_loss_interval_mean": 2.4177,
-     "val_loss": 2.4096,
-     "loop_time_s": 15.25
+     "train_loss_interval_mean": 2.4179,
+     "val_loss": 2.4067,
+     "loop_time_s": 17.8
     },
     {
      "tokens": 4915200,
      "syncs": 150,
-     "train_loss_interval_mean": 2.3784,
-     "val_loss": 2.3647,
-     "loop_time_s": 18.29
+     "train_loss_interval_mean": 2.3796,
+     "val_loss": 2.3623,
+     "loop_time_s": 21.53
     },
     {
      "tokens": 5734400,
      "syncs": 175,
-     "train_loss_interval_mean": 2.3391,
-     "val_loss": 2.3286,
-     "loop_time_s": 21.37
+     "train_loss_interval_mean": 2.3359,
+     "val_loss": 2.3261,
+     "loop_time_s": 25.03
     },
     {
      "tokens": 6553600,
      "syncs": 200,
-     "train_loss_interval_mean": 2.2909,
-     "val_loss": 2.2916,
-     "loop_time_s": 24.52
+     "train_loss_interval_mean": 2.2908,
+     "val_loss": 2.2972,
+     "loop_time_s": 28.53
     },
     {
      "tokens": 7372800,
      "syncs": 225,
-     "train_loss_interval_mean": 2.2566,
-     "val_loss": 2.2589,
-     "loop_time_s": 27.54
+     "train_loss_interval_mean": 2.2581,
+     "val_loss": 2.2603,
+     "loop_time_s": 32.12
     },
     {
      "tokens": 8192000,
      "syncs": 250,
-     "train_loss_interval_mean": 2.2222,
-     "val_loss": 2.2301,
-     "loop_time_s": 30.57
+     "train_loss_interval_mean": 2.2225,
+     "val_loss": 2.2328,
+     "loop_time_s": 35.82
     },
     {
      "tokens": 9011200,
      "syncs": 275,
-     "train_loss_interval_mean": 2.1969,
-     "val_loss": 2.2104,
-     "loop_time_s": 35.21
+     "train_loss_interval_mean": 2.1951,
+     "val_loss": 2.2085,
+     "loop_time_s": 39.34
     },
     {
      "tokens": 9830400,
      "syncs": 300,
-     "train_loss_interval_mean": 2.1616,
-     "val_loss": 2.1817,
-     "loop_time_s": 38.42
+     "train_loss_interval_mean": 2.1623,
+     "val_loss": 2.1842,
+     "loop_time_s": 42.86
     },
     {
      "tokens": 10649600,
      "syncs": 325,
-     "train_loss_interval_mean": 2.1329,
-     "val_loss": 2.1553,
-     "loop_time_s": 41.46
+     "train_loss_interval_mean": 2.1335,
+     "val_loss": 2.1562,
+     "loop_time_s": 46.57
     },
     {
      "tokens": 11468800,
      "syncs": 350,
-     "train_loss_interval_mean": 2.1097,
-     "val_loss": 2.1387,
-     "loop_time_s": 44.49
+     "train_loss_interval_mean": 2.1107,
+     "val_loss": 2.1393,
+     "loop_time_s": 50.08
     },
     {
      "tokens": 12288000,
      "syncs": 375,
-     "train_loss_interval_mean": 2.0899,
-     "val_loss": 2.1256,
-     "loop_time_s": 47.6
+     "train_loss_interval_mean": 2.0907,
+     "val_loss": 2.1255,
+     "loop_time_s": 53.57
     },
     {
      "tokens": 13107200,
      "syncs": 400,
-     "train_loss_interval_mean": 2.0726,
-     "val_loss": 2.1081,
-     "loop_time_s": 50.73
+     "train_loss_interval_mean": 2.0733,
+     "val_loss": 2.1092,
+     "loop_time_s": 57.11
     },
     {
      "tokens": 13926400,
      "syncs": 425,
-     "train_loss_interval_mean": 2.0537,
-     "val_loss": 2.0962,
-     "loop_time_s": 53.75
+     "train_loss_interval_mean": 2.0545,
+     "val_loss": 2.0969,
+     "loop_time_s": 60.81
     },
     {
      "tokens": 14745600,
      "syncs": 450,
-     "train_loss_interval_mean": 2.0417,
-     "val_loss": 2.0893,
-     "loop_time_s": 56.79
+     "train_loss_interval_mean": 2.0424,
+     "val_loss": 2.0901,
+     "loop_time_s": 64.31
     },
     {
      "tokens": 15564800,
      "syncs": 475,
-     "train_loss_interval_mean": 2.0355,
-     "val_loss": 2.0829,
-     "loop_time_s": 59.86
+     "train_loss_interval_mean": 2.0362,
+     "val_loss": 2.0839,
+     "loop_time_s": 67.82
     },
     {
      "tokens": 16384000,
      "syncs": 500,
-     "train_loss_interval_mean": 2.027,
-     "val_loss": 2.0786,
-     "loop_time_s": 63.0
+     "train_loss_interval_mean": 2.0278,
+     "val_loss": 2.0798,
+     "loop_time_s": 71.54
     }
    ]
   }
