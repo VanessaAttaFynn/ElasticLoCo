@@ -1,0 +1,45 @@
+{
+ "experiment": "04_pylo_check",
+ "pylo_commit": "d05c6c1e4f4d7c46a91828a0826c2699bfe48211",
+ "optimizer": "ELO_CELO2_naive",
+ "optimizer_settings": {
+  "lr": 0.000316,
+  "weight_decay": 0.1,
+  "adam_lr_mult": 20
+ },
+ "hf_weights": "DiamondXL/elo-celo2",
+ "lo_weights_sha256": "0097542c50fb279a5175d931b99e80d1288fb1b7174e79b25885352d36362b4f",
+ "install_time_s": 13.1,
+ "cuda_kernels_available": false,
+ "state_check": {
+  "state_tensors_checked": 265,
+  "unchanged_after_copy": true,
+  "step_after_copy_ok": true
+ },
+ "short_runs": [
+  {
+   "optimizer": "AdamW",
+   "steps": 50,
+   "batch_size": 256,
+   "mean_step_time_s": 0.0771,
+   "first_loss": 4.2375,
+   "last_loss": 2.5236,
+   "val_loss_after": 2.5229,
+   "all_finite": true
+  },
+  {
+   "optimizer": "ELO-CELO2",
+   "steps": 50,
+   "batch_size": 256,
+   "mean_step_time_s": 0.1644,
+   "first_loss": 4.2375,
+   "last_loss": 2.8567,
+   "val_loss_after": 2.8507,
+   "all_finite": true
+  }
+ ],
+ "data_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+ "start_weights_sha256": "f4277968960dfe4fef0286ab2c015ad00b752f435efe04361e1d8e62497b4d1c",
+ "device": "Tesla T4",
+ "torch_version": "2.14.1+cu130"
+}
