@@ -10,7 +10,9 @@ All experiments use the same model, data split, starting weights (fixed seed, ch
 |---|---|
 | `notebooks/01_baseline.ipynb` | One model trained with AdamW. The reference run. |
 | `notebooks/02_diloco.ipynb` | Pilot: four simulated workers with DiLoCo (AdamW inside each worker, Nesterov SGD to combine them), syncing every H = 1, 10 or 50 steps. |
-| `notebooks/03_diloco_controls.ipynb` | DiLoCo with controls: a second baseline at the same total batch size (256), simple averaging as an alternative outer optimizer, a momentum control at H = 1, and built-in numerical checks. |
+| `notebooks/03_diloco_controls.ipynb` | DiLoCo with controls: a second baseline at the same total batch size (256), simple averaging as an alternative outer optimizer, a momentum control at H = 1, and built-in numerical checks. Version 2 (the learning rate follows each worker's local step). |
+| `notebooks/04_pylo_check.ipynb` | Compatibility check for the PyLO learned optimizer (ELO-CELO2, pinned commit): installation, weight loading, optimizer state surviving weight copies, and a short timing run. Not a comparison. |
+| `notebooks/archive/03_diloco_controls_v1.ipynb` | Version 1 of notebook 03, kept for the record. Its learning rate depended on the order workers ran in, which changed the schedule between workers. |
 
 ## Results
 
